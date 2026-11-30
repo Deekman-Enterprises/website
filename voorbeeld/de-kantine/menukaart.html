@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Menukaart — De Kantine Walburg</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200;300;500&amp;family=Bebas+Neue&amp;family=Barlow:wght@400;500;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FFFFFF;color:#000000;font-family:'Barlow',Helvetica,Arial,sans-serif}
+a{color:#000000;text-decoration:none}a:hover{color:#000000;text-decoration:underline;text-underline-offset:4px}
+.dk-pill{transition:background .15s,color .15s}
+.dk-pill:hover{background:#000000;color:#FFFFFF;text-decoration:none}
+.dk-btn{transition:background .15s,color .15s}
+.dk-btn:hover{background:#D59188;color:#000000;text-decoration:none}
+.dk-tab{cursor:pointer;font-family:'Oswald',sans-serif;transition:background .15s,color .15s}
+@media (prefers-reduced-motion: reduce){*{transition:none!important}}
+</style>
+<style>[hidden]{display:none!important}</style>
+</head>
+<body>
+<div style="background: #FFFFFF; color: #000000; min-height: 100vh">
+
+<header style="background: #697368">
+<div style="max-width: 1320px; margin: 0 auto; padding: 24px 32px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px">
+<a href="index.html" aria-label="De Kantine — home" style="display: inline-block; background: #000000; padding: 7px">
+<span style="display: block; border: 2px solid #FFFFFF; padding: 8px 22px; font-family: 'Oswald', sans-serif; font-weight: 200; font-size: 40px; line-height: 1.05; letter-spacing: 0.02em; color: #FFFFFF">DE KANTINE</span>
+</a>
+<nav aria-label="Hoofdmenu" style="display: flex; flex-wrap: wrap; align-items: center; gap: 4px; background: #000000; border: 2px solid #FFFFFF; outline: 7px solid #000000; padding: 0 8px">
+<a href="index.html" style="color: #FFFFFF; font-family: 'Oswald', sans-serif; font-weight: 300; font-size: 19px; letter-spacing: 0.04em; padding: 0 14px; min-height: 48px; display: inline-flex; align-items: center">Home</a>
+<span aria-hidden="true" style="width: 2px; height: 22px; background: #D59188"></span>
+<a href="menukaart.html" style="color: #D59188; font-family: 'Oswald', sans-serif; font-weight: 300; font-size: 19px; letter-spacing: 0.04em; padding: 0 14px; min-height: 48px; display: inline-flex; align-items: center">Menukaart</a>
+<span aria-hidden="true" style="width: 2px; height: 22px; background: #D59188"></span>
+<a href="bestellen.html" style="color: #FFFFFF; font-family: 'Oswald', sans-serif; font-weight: 300; font-size: 19px; letter-spacing: 0.04em; padding: 0 14px; min-height: 48px; display: inline-flex; align-items: center">Online bestellen</a>
+<span aria-hidden="true" style="width: 2px; height: 22px; background: #D59188"></span>
+<a href="bestellen.html" style="color: #FFFFFF; font-family: 'Oswald', sans-serif; font-weight: 300; font-size: 19px; letter-spacing: 0.04em; padding: 0 14px; min-height: 48px; display: inline-flex; align-items: center">Reserveren</a>
+</nav>
+</div>
+</header>
+
+<section aria-labelledby="menu-kop">
+<div style="max-width: 1320px; margin: 0 auto; padding: 72px 32px 40px; box-sizing: border-box; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 28px">
+<div style="display: flex; flex-direction: column; gap: 12px">
+<h1 id="menu-kop" style="margin: 0; font-family: 'Oswald', sans-serif; font-weight: 200; font-size: clamp(56px, 7vw, 104px); line-height: 1; letter-spacing: 0.01em; text-transform: uppercase">Ons menu</h1>
+<p style="margin: 0; font-size: 18px; line-height: 1.55; color: #333333; max-width: 560px">Alle prijzen in euro's. Allergie of een speciale wens? Vraag het ons gerust.</p>
+</div>
+<div role="tablist" aria-label="Kies een kaart" style="display: flex; border: 2px solid #000000">
+<span id="tabs" style="display: contents"></span>
+</div>
+</div>
+</section>
+
+<section aria-label="Menukaart" style="padding-bottom: 96px">
+<div style="max-width: 1320px; margin: 0 auto; padding: 0 32px; box-sizing: border-box">
+<div id="frame"><div id="cols" style="display: flex; flex-wrap: wrap; gap: 0"></div>
+<div style="border-top: 2px solid #000000; padding: 24px 40px; display: flex; flex-direction: column; gap: 6px; background: #FFFFFF">
+<p style="margin: 0; font-weight: 700; font-size: 15px; letter-spacing: 0.1em; text-transform: uppercase">Wij maken zoveel mogelijk gebruik van producten uit de regio</p>
+<p style="margin: 0; font-size: 15px; line-height: 1.5; letter-spacing: 0.08em; text-transform: uppercase; color: #5C5C58">Onze koffie komt van Giraffe, brood van Jordy's Bakery, boerenkaas uit de Alblasserwaard. Heeft u vragen of wensen, dan horen wij dit graag.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section aria-label="Bestellen of reserveren" style="background: #697368">
+<div style="max-width: 1320px; margin: 0 auto; padding: 72px 32px; box-sizing: border-box; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 28px">
+<p style="margin: 0; color: #FFFFFF; font-family: 'Oswald', sans-serif; font-weight: 300; font-size: clamp(32px, 3.6vw, 48px); line-height: 1.1">Trek gekregen? Bestel online<br>of reserveer een tafel.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<a href="bestellen.html" class="dk-btn" style="background: #000000; color: #FFFFFF; font-family: 'Oswald', sans-serif; font-weight: 300; font-size: 19px; letter-spacing: 0.06em; padding: 0 26px; min-height: 52px; display: inline-flex; align-items: center">Online bestellen</a>
+<a href="bestellen.html" class="dk-pill" style="background: #D59188; color: #000000; border-radius: 999px; padding: 0 28px; min-height: 52px; display: inline-flex; align-items: center; font-family: 'Oswald', sans-serif; font-weight: 300; font-size: 19px; letter-spacing: 0.06em">078-7855014</a>
+</div>
+</div>
+</section>
+
+<footer style="background: #000000; color: #FFFFFF">
+<div style="max-width: 1320px; margin: 0 auto; padding: 36px 32px; box-sizing: border-box; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 20px; font-size: 15px">
+<span style="border: 2px solid #FFFFFF; padding: 6px 16px; font-family: 'Oswald', sans-serif; font-weight: 200; font-size: 28px; letter-spacing: 0.02em">DE KANTINE</span>
+<span>Winkelcentrum Walburg, Zwijndrecht · 078-7855014 · info@dekantinewalburg.nl</span>
+<span style="color: #BDBDBD">© 2026 De Kantine</span>
+</div>
+</footer>
+
+</div>
+<script>
+const I = (n, p, d) => ({ n, p, d: d || '', hasD: !!d });
+    const S = (title, sub, items) => ({ title, sub: sub || '', hasSub: !!sub, items });
+    const eten = [
+      [
+        S('Ontbijt', 'All day breakfast', [
+          I('Ontbijtje De Kantine', '10', 'Yoghurt | vers fruit | huisgemaakte granola | gekookt eitje | croissant | jam | koffie/thee'),
+          I('Croissant', '4.6', 'Jam | boter'),
+          I('Gezond ontbijttaartje', '10', 'Havermout | dadels | kokosolie | yoghurt | vers fruit | pure chocolade'),
+          I('American pancakes', '10', 'Maple syrup | vers fruit | slagroom'),
+          I('Uitsmijter perfecto', '13.8', 'Boeren achterham | gesmolten kaas')
+        ]),
+        S('Tosti’s', '', [
+          I('Belegen kaas', '7.8', 'Extra veel kaas'),
+          I('Boeren achterham en kaas', '7.8'),
+          I('Hot & spicy', '7.8', 'Pikante salami | jalapeños')
+        ]),
+        S('Salades', 'Geserveerd met groenten van het seizoen en brood', [
+          I('Noorse gerookte zalm', '15', 'Met mierikswortel­dressing'),
+          I('Geitenkaas uit de oven', '14.5', 'Met honing uit de Biesbosch'),
+          I('Pittige kip', '14.5', 'Met ingelegde groenten en koriander'),
+          I('Carpaccio', '14.5', 'Met truffelmayonaise')
+        ]),
+        S('Soep', '', [
+          I('Soep van de week', '7', 'Vraag naar de smaak'),
+          I('Romige tomatensoep', '7', 'Crème fraîche | verse kruiden')
+        ]),
+        S('On the side', '', [
+          I('Zoete aardappelfriet', '8.7', 'Truffelmayonaise | Parmezaanse kaas')
+        ])
+      ],
+      [
+        S('Broodjes', 'Rustiek bol naturel of meerzaden | toast', [
+          I('Boerenkaas', '11', 'Vijgenjam | tuinkers'),
+          I('Noorse gerookte zalm', '12.5', 'Roomkaas | mierikswortel­dressing'),
+          I('Filet americain', '11', 'Vers gekookt ei | snippertje ui'),
+          I('Verse eiersalade', '11'),
+          I('Verse tonijnsalade', '11'),
+          I('Gezond', '11.5'),
+          I('Brie uit de oven', '11', 'Appel | honing | walnoot'),
+          I('Carpaccio Black Angus', '12', 'Parmezaan | pijnboompitten | rucola | truffelmayonaise'),
+          I('Gerookte kipfilet', '11', 'Roomkaas | honing-mosterddressing')
+        ]),
+        S('De Kantine specials', '', [
+          I('Toast smashed avocado', '15', 'Kastanjechampignons | gepocheerd ei'),
+          I('Proeverij De Kantine', '14', 'Soep met div. belegde canapés'),
+          I('Club sandwich', '15', 'Kipfilet | sla | tomaat | kaas | truffelmayonaise | spiegelei | bacon'),
+          I('Club zalm', '16', 'Mango | avocado | ei | limoen-wasabimayonaise'),
+          I('Kipsaté', '16.5', 'Met friet of brood'),
+          I('Kantine burger', '16.5', 'Met friet | kaas | bacon | sla | tomaat'),
+          I('Toast hummus', '11', 'Gegrilde groenten | rucola | harissa'),
+          I('Broodje pittige kip', '12.5', 'Ingelegde groenten | koriander'),
+          I('Broodje gerookte makreelsalade', '11.5', 'Granny Smith | limoen-wasabimayonaise'),
+          I('Broodje meatball', '11.5', 'Pindasaus | ingelegde groenten | bosui'),
+          I('Twee ’Cas Spijkers’ kroketten', '12', 'Landbrood | mosterd')
+        ])
+      ]
+    ];
+    const drinken = [
+      [
+        S('Koffie', '', [
+          I('Zwarte koffie', '3'), I('Espresso', '3'), I('Cappuccino', '3.4'), I('Latte macchiato', '3.9'),
+          I('Flat white', '3.8'), I('Chai latte', '4.8'), I('Havermelk', '0.5'), I('Extra shot', '0.5')
+        ]),
+        S('Taarten & cakes', '', [
+          I('Wisselend zoet', 'v.a. 4.5'), I('Wisselende taart', '5'), I('Vegan', 'v.a. 5')
+        ]),
+        S('Thee', '', [
+          I('Keuze uit', '2.8', 'Zwart | groen | rooibos | jasmijn | strawberry | seizoensthee'),
+          I('Verse munt', '3.5'), I('Verse gember', '3.5'),
+          I('Warme chocolademelk', '3.5'), I('Slagroom', '0.5')
+        ]),
+        S('Frisdranken', '', [
+          I('Spa rood of blauw', '2.8'), I('Coca-Cola', '3'), I('Coca-Cola Zero', '3'), I('Ice tea', '3'),
+          I('Ice tea green', '3'), I('Fanta orange', '3'), I('Cassis', '3.2'), I('Ginger ale', '3.2'),
+          I('Bitter lemon', '3.2'), I('Tonic', '3.2'), I('Rose lemonade', '4'), I('7UP', '3.1'),
+          I('Rivella', '3.2'), I('Melk', '2.6')
+        ])
+      ],
+      [
+        S('Sapbar', '', [
+          I('Smoothie', '5'), I('Verse jus', '4.5'), I('Bio appelsap', '3.5')
+        ]),
+        S('Dranken', '', [
+          I('Huiswijn', '5', 'Rood | wit | rosé'),
+          I('Prosecco', '7.5'),
+          I('Heineken', '3.4'), I('Heineken 0.0', '3.3'), I('Seizoensbier', '5'),
+          I('Westmalle Tripel', '5'), I('D’Ambagter', '5'), I('Kriekbier', '5'), I('Kantine Blond', '5')
+        ]),
+        S('Sweets & bites', 'Leuk om te delen', [
+          I('De Kantine plank zoet', '14', 'Proeverij van div. zoetigheden'),
+          I('Bitterballen', '6', '6 stuks'),
+          I('Kaasstengels met chilisaus', '6', '6 stuks')
+        ])
+      ]
+    ];
+let tab='eten';
+function esc(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;')}
+function render(){
+ const T=document.getElementById('tabs');T.innerHTML='';
+ for(const [k,l] of [['eten','Eten'],['drinken','Drinken & zoet']]){const on=k===tab;const b=document.createElement('button');b.type='button';b.className='dk-tab';b.setAttribute('role','tab');b.setAttribute('aria-selected',on);b.textContent=l;
+  b.style.cssText='border: 0; min-height: 52px; padding: 0 28px; font-weight: 300; font-size: 20px; letter-spacing: 0.06em; background: '+(on?'#000000':'#FFFFFF')+'; color: '+(on?'#FFFFFF':'#000000');b.onclick=()=>{tab=k;render()};T.append(b)}
+ const isE=tab==='eten';const tint=isE?'#F4E2DF':'#DDE0DB';
+ document.getElementById('frame').style.cssText='border: 2px solid #000000; outline: 10px solid #FFFFFF; box-shadow: 0 0 0 12px #000000; margin: 12px; background: linear-gradient(to bottom right, #FFFFFF 55%, '+tint+' 55%)';
+ const data=isE?eten:drinken;
+ document.getElementById('cols').innerHTML=data.map((secs,i)=>'<div style="flex: 1 1 420px; min-width: 0; padding: 44px 40px; box-sizing: border-box; display: flex; flex-direction: column; gap: 44px;'+(i===0?' border-right: 2px solid #000000;':'')+'">'+secs.map(sec=>'<div style="display: flex; flex-direction: column; gap: 10px"><div style="display: flex; flex-direction: column; gap: 2px"><h2 style="margin: 0; font-family: \'Bebas Neue\', sans-serif; font-weight: 400; font-size: 46px; line-height: 1; letter-spacing: 0.05em">'+esc(sec.title)+'</h2>'+(sec.hasSub?'<p style="margin: 0; font-style: italic; font-size: 17px; letter-spacing: 0.06em; text-transform: uppercase; color: #5C5C58">'+esc(sec.sub)+'</p>':'')+'</div><ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px">'+sec.items.map(it=>'<li style="display: flex; flex-direction: column; gap: 2px"><span style="display: flex; justify-content: space-between; gap: 16px; font-weight: 700; font-size: 17px; letter-spacing: 0.1em; text-transform: uppercase"><span>'+esc(it.n)+'</span><span style="font-weight: 400; color: #5C5C58; white-space: nowrap">'+esc(it.p)+'</span></span>'+(it.hasD?'<span style="font-size: 15px; line-height: 1.5; letter-spacing: 0.08em; text-transform: uppercase; color: #5C5C58">'+esc(it.d)+'</span>':'')+'</li>').join('')+'</ul></div>').join('')+'</div>').join('');
+}
+render();
+</script>
+</body>
+</html>
