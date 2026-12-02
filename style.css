@@ -193,4 +193,106 @@ button:disabled { opacity: 0.6; cursor: wait !important; }
   to { clip-path: inset(0 0 0 0); opacity: 1; transform: scale(1); }
 }
 .intro-bezig header img { opacity: 0; }
-header img { transition: opacity 0.2s ease 0.85s; }
+
+/* ===== Website-prijscalculator (offerte.html) ===== */
+.calc-wrap { max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 32px; align-items: flex-start; }
+.calc-hoofd { flex: 1 1 600px; min-width: 0; }
+.calc-stappen { list-style: none; margin: 0 0 18px; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.calc-stapnaam {
+  font: inherit; font-size: 14px; font-weight: 600; display: inline-flex; align-items: center; gap: 8px; min-height: 40px;
+  padding: 8px 14px 8px 8px; border-radius: 99px; border: 1px solid #E3E1D9; background: #FFFFFF; color: #4A5068; cursor: pointer;
+}
+.calc-stapnaam span { width: 24px; height: 24px; border-radius: 50%; background: #ECEAE3; display: inline-flex; align-items: center; justify-content: center; font-size: 13px; }
+.calc-stapnaam.actief { background: #12172B; color: #F6F5F1; border-color: #12172B; }
+.calc-stapnaam.actief span { background: #F2C230; color: #12172B; }
+.calc-stapnaam.klaar span { background: #DDF2E3; color: #145A32; }
+.calc-kaart { background: #FFFFFF; border: 1px solid #E3E1D9; border-radius: 22px; padding: clamp(22px, 4vw, 36px); }
+.calc-boven { display: flex; align-items: center; gap: 16px; margin-bottom: 22px; font-size: 14px; font-weight: 600; color: #2B3A8C; }
+.calc-voortgang { flex: 1; height: 6px; border-radius: 6px; background: #ECEAE3; overflow: hidden; }
+.calc-voortgang span { display: block; height: 100%; width: var(--p, 0%); background: #F2C230; border-radius: 6px; transition: width 0.5s cubic-bezier(0.2, 0.7, 0.2, 1); }
+.calc-titel { margin: 0 0 8px; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: clamp(26px, 3vw, 34px); line-height: 1.15; outline: none; }
+.calc-intro { margin: 0 0 22px; color: #4A5068; line-height: 1.6; }
+.calc-lijst { display: flex; flex-direction: column; gap: 10px; }
+.calc-optie {
+  position: relative; display: flex; align-items: center; gap: 16px; padding: 18px 20px; border-radius: 16px;
+  border: 1.5px solid #E3E1D9; background: #FBFAF7; cursor: pointer; transition: border-color 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+}
+.calc-optie:hover { border-color: #9EA4BA; }
+.calc-optie.aan { border-color: #12172B; background: #FFFFFF; box-shadow: 0 8px 22px rgba(18, 23, 43, 0.08); }
+.calc-optie input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.calc-optie:has(input:focus-visible) { outline: 3px solid #F2C230; outline-offset: 2px; }
+.calc-vink { flex-shrink: 0; width: 24px; height: 24px; border-radius: 50%; border: 2px solid #9EA4BA; display: flex; align-items: center; justify-content: center; transition: all 0.2s ease; }
+input[type="checkbox"] + .calc-vink { border-radius: 7px; }
+.calc-optie.aan .calc-vink { background: #12172B; border-color: #12172B; }
+.calc-optie.aan .calc-vink::after { content: ""; width: 10px; height: 6px; border: 2.5px solid #F2C230; border-top: 0; border-right: 0; transform: translateY(-1px) rotate(-45deg); }
+.calc-tekst { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 3px; }
+.calc-naam { font-weight: 600; font-size: 17px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.calc-badge { font-size: 12px; font-weight: 600; color: #7A5A00; background: #FCEFC4; padding: 2px 9px; border-radius: 99px; }
+.calc-uitleg { color: #4A5068; font-size: 15px; line-height: 1.5; }
+.calc-prijs { flex-shrink: 0; font-weight: 700; font-size: 16px; text-align: right; white-space: nowrap; }
+.calc-teller-rij { cursor: default; }
+.calc-aantal { display: inline-flex; align-items: center; gap: 4px; }
+.calc-aantal button { width: 40px; height: 40px; border-radius: 10px; border: 1px solid #D6D3C8; background: #FFFFFF; font: inherit; font-size: 20px; cursor: pointer; color: #12172B; }
+.calc-aantal button:disabled { opacity: 0.35; cursor: not-allowed !important; }
+.calc-aantal output { min-width: 32px; text-align: center; font-weight: 700; font-size: 17px; }
+.calc-knoppen { display: flex; justify-content: space-between; gap: 12px; margin-top: 26px; }
+.calc-knoppen #calc-verder { margin-left: auto; }
+.calc-knop {
+  font: inherit; font-weight: 600; font-size: 16px; min-height: 50px; padding: 13px 24px; border-radius: 10px; cursor: pointer;
+  background: #12172B; color: #F6F5F1; border: 1px solid #12172B; text-decoration: none; display: inline-flex; align-items: center; justify-content: center;
+}
+.calc-knop:hover { color: #F6F5F1; filter: brightness(1.15); }
+.calc-knop-rand { background: transparent; color: #12172B; }
+.calc-knop-rand:hover { color: #12172B; background: #F6F5F1; }
+.calc-knop-geel { background: #F2C230; color: #12172B; border-color: #F2C230; margin-top: 8px; }
+.calc-knop-geel:hover { color: #12172B; }
+.calc-velden { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+.calc-velden label { display: flex; flex-direction: column; gap: 6px; font-weight: 600; font-size: 15px; }
+.calc-velden .breed { grid-column: 1 / -1; }
+.calc-velden input, .calc-velden textarea { font: inherit; font-weight: 400; font-size: 16px; padding: 12px 14px; border-radius: 10px; border: 1px solid #D6D3C8; background: #FBFAF7; color: #12172B; }
+.calc-velden input:focus, .calc-velden textarea:focus { border-color: #12172B; background: #FFFFFF; }
+.calc-klein { margin: 16px 0 0; font-size: 14px; color: #4A5068; }
+.calc-bedankt { text-align: center; padding: 20px 0; outline: none; }
+.calc-bedankt-icoon { width: 64px; height: 64px; margin: 0 auto 16px; border-radius: 50%; background: #DDF2E3; color: #145A32; font-size: 30px; font-weight: 700; display: flex; align-items: center; justify-content: center; }
+.calc-overzicht {
+  flex: 0 1 360px; min-width: 0; position: sticky; top: 24px; background: #12172B; color: #F6F5F1;
+  border-radius: 22px; padding: 28px; margin-top: 58px;
+}
+.calc-overzicht h2 { margin: 0 0 18px; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 24px; }
+.calc-regels { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px; font-size: 15px; }
+.calc-regels li { display: flex; justify-content: space-between; gap: 12px; color: #C9CDDB; }
+.calc-regels li span:last-child { color: #F6F5F1; font-weight: 600; white-space: nowrap; }
+.calc-regels .calc-leeg { color: #9EA4BA; font-style: italic; }
+.calc-totaal { margin-top: 20px; padding-top: 18px; border-top: 1px solid #2C3558; display: flex; flex-direction: column; gap: 6px; }
+.calc-totaal div { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+.calc-totaal span { color: #C9CDDB; }
+.calc-totaal strong { font-family: 'Bricolage Grotesque', sans-serif; font-size: 34px; color: #F2C230; font-variant-numeric: tabular-nums; }
+.calc-totaal strong.klein { font-size: 20px; color: #F6F5F1; }
+.calc-noot { margin: 10px 0 0; font-size: 13px; color: #9EA4BA; }
+.calc-garantie { margin: 16px 0 0; padding: 12px 14px; border-radius: 12px; background: rgba(242, 194, 48, 0.12); font-size: 14px; color: #F6F5F1; }
+.calc-garantie span { color: #F2C230; font-weight: 700; }
+.calc-mini { display: none; }
+#calculator [hidden] { display: none !important; }
+@media (prefers-reduced-motion: no-preference) {
+  .calc-totaal strong.flits { animation: calc-flits 0.5s ease; }
+  #calc-stap { animation: calc-in 0.35s ease; }
+}
+@keyframes calc-flits { 0% { transform: scale(1); } 40% { transform: scale(1.08); } 100% { transform: scale(1); } }
+@keyframes calc-in { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+@media (max-width: 960px) {
+  .calc-overzicht { position: static; flex-basis: 100%; margin-top: 0; }
+  .calc-mini {
+    display: flex; position: sticky; bottom: 0; z-index: 20; margin: 24px -24px -64px; padding: 12px 24px calc(12px + env(safe-area-inset-bottom));
+    align-items: center; justify-content: space-between; gap: 12px; background: #12172B; color: #F6F5F1; font-size: 15px;
+  }
+  .calc-mini strong { color: #F2C230; font-size: 18px; }
+  .calc-mini button { font: inherit; font-weight: 600; font-size: 14px; min-height: 44px; padding: 8px 14px; border-radius: 8px; border: 1px solid rgba(246, 245, 241, 0.35); background: transparent; color: #F6F5F1; cursor: pointer; }
+  .calc-stapnaam { font-size: 0; padding: 8px; gap: 0; }
+  .calc-stapnaam.actief { font-size: 14px; padding-right: 14px; gap: 8px; }
+  .calc-stapnaam span { font-size: 13px; }
+}
+@media (max-width: 520px) {
+  .calc-optie { padding: 16px; gap: 12px; flex-wrap: wrap; }
+  .calc-prijs { width: 100%; text-align: left; padding-left: 36px; font-size: 15px; }
+  .calc-teller-rij .calc-prijs { padding-left: 0; }
+}
