@@ -328,10 +328,21 @@
         logo.style.transition = 'transform 0.9s cubic-bezier(0.7, 0, 0.2, 1)';
         logo.style.transform = 'translate(' + tx + 'px,' + ty + 'px) scale(' + sx + ')';
         laag.classList.add('weg');
-        setTimeout(function () {
+        var overgedragen = false;
+        function draagOver() {
+          // Logo staat precies op zijn plek: echte logo meteen tonen, daarna pas de laag weghalen (geen knipper)
+          if (overgedragen) return; overgedragen = true;
+          doel.style.transition = 'none';
           document.documentElement.classList.remove('intro-bezig');
-          laag.parentNode && laag.parentNode.removeChild(laag);
-        }, 1000);
+          requestAnimationFrame(function () {
+            requestAnimationFrame(function () {
+              laag.parentNode && laag.parentNode.removeChild(laag);
+              doel.style.transition = '';
+            });
+          });
+        }
+        logo.addEventListener('transitionend', draagOver);
+        setTimeout(draagOver, 950);
       }
       laag.addEventListener('click', sluit);
       setTimeout(sluit, 2300);
