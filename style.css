@@ -154,13 +154,13 @@ button:disabled { opacity: 0.6; cursor: wait !important; }
   cursor: pointer;
 }
 /* Middelgrote schermen: menu iets compacter zodat het op één regel past */
-@media (min-width: 1161px) {
+@media (min-width: 1261px) {
   #hoofdmenu { gap: 0 !important; }
   #hoofdmenu a { padding-left: 10px !important; padding-right: 10px !important; }
   #hoofdmenu a[href="inloggen.html"], #hoofdmenu a[href="contact.html"] { margin-left: 6px !important; }
   header img { height: 42px !important; }
 }
-@media (max-width: 1160px) {
+@media (max-width: 1260px) {
   .menu-btn { display: inline-flex; align-items: center; }
   header img { height: 40px !important; }
   #hoofdmenu { display: none !important; width: 100%; flex-direction: column; align-items: stretch !important; }
