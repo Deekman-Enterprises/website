@@ -55,6 +55,23 @@
           beeld: function () { return window.DE_CRM ? DE_CRM.scherm('pipeline') : ''; } }
       ]
     },
+    tafelpuls: {
+      naam: 'Tafelpuls', kleur: '#E8432E', sub: 'Van reservering tot bon, voor lunchrooms en cafés',
+      stappen: [
+        { kop: 'Een gast reserveert online', tekst: 'Via de knop op je eigen website kiest de gast het aantal personen, de dag en een tijd. De reservering staat meteen in Tafelpuls.',
+          beeld: '<div class="tp"><div class="tp-kop"><span class="tp-logo"></span><b>Reserveer een tafel</b></div><div class="tp-rij"><span class="tp-chip">2 personen</span><span class="tp-chip">wo 9 dec</span></div><div class="tp-tijden"><span>12:00</span><span>12:15</span><span class="tp-kies">12:30</span><span>12:45</span><span class="tp-vol">13:00</span></div><div class="tp-knop tp-druk">Reserveer</div><div class="tp-pop ad-in" style="--d:2s"><b>🔔 Nieuwe online reservering</b><span>Femke Brouwer · 12:30 · 2 personen</span></div></div>' },
+        { kop: 'Alles in één dagoverzicht', tekst: 'Per tafel zie je wie wanneer komt. De nieuwe reservering staat direct op de juiste tafel, en de rode lijn laat zien hoe laat het nu is.',
+          beeld: '<div class="tp"><div class="tp-kop"><span class="tp-logo"></span><b>Vandaag</b><em>18 reserveringen · 53 gasten</em></div><div class="tp-tijdlijn"><div class="tp-uren"><span></span><span>11:00</span><span>12:00</span><span>13:00</span><span>14:00</span></div>' +
+            '<div class="tp-tafel"><b>T1 <i>2p</i></b><div><span class="tp-blok grijs" style="left:5%;width:28%">Ruud Smit</span><span class="tp-blok groen" style="left:40%;width:30%">Lotte Bakker</span></div></div>' +
+            '<div class="tp-tafel"><b>T2 <i>2p</i></b><div><span class="tp-blok groen" style="left:22%;width:30%">Jesse Kuipers</span></div></div>' +
+            '<div class="tp-tafel"><b>T3 <i>4p</i></b><div><span class="tp-blok licht tp-nieuw" style="left:58%;width:30%">Femke Brouwer</span></div></div>' +
+            '<div class="tp-tafel"><b>T4 <i>6p</i></b><div><span class="tp-blok groen" style="left:30%;width:42%">Mohamed el Amrani</span></div></div><i class="tp-nu"></i></div></div>' },
+        { kop: 'Bestellen aan tafel', tekst: 'Tik de bestelling aan in de kassa. Tafelpuls telt alles op en houdt per tafel de rekening bij.',
+          beeld: '<div class="tp"><div class="tp-kop"><span class="tp-logo"></span><b>Kassa · Tafel 3</b></div><div class="tp-bon"><p class="ad-in" style="--d:.3s"><span>2× Cappuccino</span><b>€ 7,00</b></p><p class="ad-in" style="--d:.8s"><span>1× Avocadotoast</span><b>€ 10,50</b></p><p class="ad-in" style="--d:1.3s"><span>1× Verse jus</span><b>€ 4,10</b></p><p class="tp-totaal ad-in" style="--d:1.8s"><span>Totaal</span><b>€ 21,60</b></p></div><div class="tp-knop ad-in" style="--d:2.2s">Afrekenen</div></div>' },
+        { kop: 'Afrekenen en pinnen', tekst: 'Het bedrag gaat naar je eigen pinautomaat. Na het pinnen print de bon en is de tafel weer vrij.',
+          beeld: '<div class="tp tp-pin"><div class="tp-automaat"><div class="tp-scherm"><span class="tp-bedrag">€ 21,60</span><span class="tp-ok">✓ Betaling geaccepteerd</span></div><div class="tp-toetsen"><i></i><i></i><i></i><i></i><i></i><i></i></div></div><div class="tp-pas"></div><div class="tp-print"><b>Lunchroom De Linde</b><span>Tafel 3 · € 21,60</span><span>Bedankt en tot ziens!</span></div></div>' }
+      ]
+    },
     voorraadpuls: {
       naam: 'Voorraadpuls', kleur: '#1D7A50', sub: 'Slim voorraadbeheer',
       stappen: [
