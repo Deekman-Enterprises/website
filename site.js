@@ -171,7 +171,7 @@
         '<span class="inlog-tekst"><span class="inlog-groep">' + o.groep + '</span><span class="inlog-app">' + o.app + '</span><span class="inlog-uitleg">' + o.tekst + '</span></span>' +
         '<span class="inlog-pijl" aria-hidden="true">→</span></a></li>';
     });
-    html += '</ul><p class="inlog-voet">Nog geen account? <a href="contact.html">Neem contact op</a>.</p>';
+    html += '</ul><p class="inlog-voet">Nog geen account? <a href="contact">Neem contact op</a>.</p>';
     d.innerHTML = html;
     document.body.appendChild(d);
     d.querySelector('.inlog-sluit').addEventListener('click', function () { d.close(); });
@@ -182,7 +182,7 @@
   }
 
   document.addEventListener('DOMContentLoaded', function () {
-    document.querySelectorAll('a[href="inloggen.html"]').forEach(function (a) {
+    document.querySelectorAll('a[href="inloggen"]').forEach(function (a) {
       if (!window.HTMLDialogElement) return;
       a.setAttribute('aria-haspopup', 'dialog');
       a.addEventListener('click', function (e) {

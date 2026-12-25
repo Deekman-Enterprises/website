@@ -1,16 +1,17 @@
-UPDATE: bankrekening toegevoegd (12 november 2026)
+UPDATE: adressen zonder .html (25 december 2026)
 
 WAT IS ER VERANDERD
-- IBAN NL95 RABO 0198 8934 50 t.n.v. Deekman Enterprise staat onderaan
-  elke pagina, onder je KvK-nummer en btw-id.
-- Op de contactpagina staat het onder "Btw-id".
+- Alle links op de site gaan nu naar adressen zonder .html, bijvoorbeeld
+  deekmanenterprises.com/offerte in plaats van .../offerte.html.
+- Ook de sitemap (voor Google) en de deel-informatie van elke pagina
+  gebruiken nu de korte adressen.
+- Oude links met .html blijven gewoon werken, dus niets gaat kapot.
 
 HOE ZET JE HET LIVE
 1. Ga naar github.com/Deekman-Enterprises/website
-2. Klik op "Add file" > "Upload files".
-3. Sleep ALLE html-bestanden uit deze map erin (niet deze LEESMIJ.txt).
-4. Klik op "Commit changes". Na 1-2 minuten live; ververs met Cmd+Shift+R.
+2. Upload ALLE bestanden uit deze map in de hoofdmap (niet deze LEESMIJ.txt):
+   alle .html-bestanden, site.js, style.css en sitemap.xml.
+3. Klik op "Commit changes". Na 1-2 minuten live; ververs met Cmd+Shift+R.
 
 LET OP
 - config.js zit er bewust niet bij; laat die staan.
-- Deze update bevat ook het btw-id, het KvK-nummer en "Voor bedrijven".

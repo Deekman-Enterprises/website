@@ -157,7 +157,7 @@ button:disabled { opacity: 0.6; cursor: wait !important; }
 @media (min-width: 1261px) {
   #hoofdmenu { gap: 0 !important; }
   #hoofdmenu a { padding-left: 10px !important; padding-right: 10px !important; }
-  #hoofdmenu a[href="inloggen.html"], #hoofdmenu a[href="contact.html"] { margin-left: 6px !important; }
+  #hoofdmenu a[href="inloggen"], #hoofdmenu a[href="contact"] { margin-left: 6px !important; }
   header img { height: 42px !important; }
 }
 @media (max-width: 1260px) {
